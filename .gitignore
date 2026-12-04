@@ -1,0 +1,9 @@
+# Datos personales: memoria, recordatorios, clave de API cifrada, sesiones y ajustes
+datos/
+
+# Modelo de voz (se descarga con instalar.py)
+modelos/
+
+__pycache__/
+*.pyc
+*.tmp

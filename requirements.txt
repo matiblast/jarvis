@@ -1,0 +1,12 @@
+anthropic
+truststore
+sounddevice
+SpeechRecognition
+psutil
+numpy
+vosk
+edge-tts
+pillow
+pywin32
+standard-aifc; python_version >= "3.13"
+audioop-lts; python_version >= "3.13"
